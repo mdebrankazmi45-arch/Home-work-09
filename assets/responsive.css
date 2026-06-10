@@ -1,0 +1,134 @@
+@media(max-width:768px) {
+    nav{
+        padding:20px;
+    }
+  
+    nav .menu{
+        display: none;
+    }
+
+    .container{
+        width: 100%;
+    }
+
+    nav .btn {
+        display: none;
+    }
+    nav .mobile_menu {
+    display: block;
+    font-size: 50px;
+}
+
+
+#hero {
+
+    padding:30px;
+
+}
+
+#hero .hero_text {
+    width: 100%;
+}
+
+#hero .img{
+    width: 100%;
+    margin-top: 40px;
+}
+
+#hero .container h4 {
+ font-size: 44px;
+ 
+}
+
+#hero .container p {
+    font-size: 15px;
+}
+
+
+section .clientimg {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.container .clienttext{
+    margin-top: 20px;
+}
+ 
+.container .clienttext h4{
+    font-size: 24px;
+}
+
+.container .clienttext p {
+   font-size: 13px;
+}
+
+ .clientimg img {
+    height: 25px;
+    
+}
+section .clientimg {
+    gap:60px
+}
+/* hello */
+
+#comunity .heading h4 {
+
+font-size: 20px;
+ 
+}
+
+
+#comunity .heading p {
+
+ 
+font-size: 10px;
+ 
+}
+
+
+#comunity .card h4 {
+     
+font-size: 15px;
+ 
+}
+
+#comunity .card p {
+ 
+font-size: 10px;
+ 
+}
+
+
+#count .main_content_box h4{
+   
+font-size: 20px;
+ 
+}
+
+#count p {
+ 
+font-size: 10px;
+ 
+}
+
+
+
+#comunity .card{
+    margin-top: 40px;
+    width: 100%;
+}
+#count .content,#count .numbers{
+    padding: 0 10px;
+}
+#count .content,#count .numbers {
+    width:100%;
+}
+
+
+#count .main_content_box{
+    margin-top: 20px;
+    width:100%;
+    margin-left: 50px;
+     
+}
+}
